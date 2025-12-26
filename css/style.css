@@ -1,0 +1,29 @@
+.true{
+    background-color: rgb(0, 175, 102);
+    color: white;
+    padding:5px 15px;
+}
+
+.false{
+    background-color: rgb(240, 57, 57);
+    color: white;
+    padding:5px 15px;
+}
+
+.take{
+    background-color: blue;
+    color: white;
+    padding:5px 15px;
+}
+
+.free {
+    background-color: blue;
+    color: white;
+    padding:5px 15px;
+    opacity: 0.6;
+    transition: 0.3s;
+}
+
+.free:hover{
+    opacity: 1;
+}
